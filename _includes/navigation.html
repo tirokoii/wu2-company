@@ -1,0 +1,29 @@
+<nav>
+    <div class="navbar">
+        <a href="index.html">
+            <div class="brand">
+                <img class="logo" src="/images/reboil.logo.svg" alt="logo">
+                <div class="brand-text">
+                    <p class="first-brand">Re<p class="second-brand">Boil</p></p>
+                </div>
+            </div>
+        </a>
+        <div class="nav">
+            <ul class="nav-list">
+                {% for item in nav-list.items %}
+                    {% if item.tag == "front" %}
+                        {% if item.title == "Beställ" %}
+                        <li  class="call-for-action">
+                            <a href="{{ item.url }}">{{ item.title }}</a>
+                        </li>
+                        {% endif %}
+                    <li id="btn">
+                        <a href="{{ item.url }}">{{ item.title }}</a>
+                    </li>
+                    {% endif %}
+                {% endfor %}
+                    <span  class="hamburger" onclick="openNav()">☰</span>
+            </ul>
+        </div>
+    </div>
+</nav>

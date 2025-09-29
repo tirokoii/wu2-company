@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hem - ReBoil co</title>
+    <link rel="icon" href="images/reboil.logo.svg">
+
+    <link rel="stylesheet" href="/css/graphic-profile-style.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/reset.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Darker+Grotesque:wght@300..900&family=Inknut+Antiqua:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    {% include "side-navigation.html" %}
+    <div id="bodyContent">
+        {% include "navigation.html" %}
+        {{ content }}
+        {% include "footer.html" %}
+    </div>
+</body>
+</html>
+
+<script>
+    function openNav() {
+        document.getElementById("sidenav").style.width = "250px";
+        bodyContent.style.filter = "blur(2px)";
+        bodyContent.style.opacity = "80%";
+        document.body.style.backgroundColor = "gray";
+        sideNav.style.filter = "blur(0px)";
+    }
+
+    function closeNav() {
+        document.getElementById("sidenav").style.width = "0";
+        bodyContent.style.filter = "blur(0)";
+        bodyContent.style.opacity = "100%";
+        document.body.style.backgroundColor = "white";
+        sideNav.style.filter = "blur(0)";
+    }
+</script>

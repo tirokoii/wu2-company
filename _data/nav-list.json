@@ -1,0 +1,40 @@
+{
+    "items": [
+        {
+            "title": "Om",
+            "url": "/about",
+            "tag": "side"
+            
+        },
+        {
+            "title": "Medlem",
+            "url": "#",
+            "tag": "front"
+        },
+        {
+            "title": "Butiker",
+            "url": "#",
+            "tag": "front"
+        },
+        {
+            "title": "Erbjudanden",
+            "url": "#",
+            "tag": "front"
+        },
+        {
+            "title": "Beställ",
+            "url": "#",
+            "tag": "front"
+        },
+        {
+            "title": "Grafisk profil",
+            "url": "/graphic-profile",
+            "tag": "side"
+        },
+        {
+            "title": "Github",
+            "url": "https://github.com/tirokoii/reboil/blob/main/index.html",
+            "tag": "side"
+        }
+    ]
+}

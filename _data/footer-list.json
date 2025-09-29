@@ -1,0 +1,30 @@
+{
+    "items": [
+          {
+            "title": "Produkter",
+            "content": [
+                "Kaffekoppar",
+                "Merch",
+                "Erbjudanden"
+            ]
+          },
+          {
+            "title": "ReBoil",
+            "content": [
+                "Hållbarhet",
+                "Tillverkning",
+                "Sammarbeten",
+                "Jobba på ReBoil"
+            ]
+          },
+          {
+            "title": "Följ oss",
+            "content": [
+                "Instagram",
+                "Facebook",
+                "Twitter",
+                "LinkedIn"
+            ]
+          }
+    ]
+}

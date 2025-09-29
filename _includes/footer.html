@@ -1,0 +1,18 @@
+<footer>
+    <div class = "top-footer">
+        <h3>Information & hjälp:</h3>
+        <p>Detta är bara ett skolarbete, hitte-på</p>
+    </div>
+    <div class = "bottom-footer">
+        {% for item in footer-list.items %}
+        <div class="box">
+                <h3>{{ item.title }}</h3>
+                <ul>
+                    {% for i in item.content %}
+                        <li>{{ i }}</li>
+                    {% endfor %}
+                </ul>
+        </div>
+        {% endfor %}
+    </div>
+</footer>

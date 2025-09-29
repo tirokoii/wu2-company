@@ -1,0 +1,12 @@
+<div id="sidenav" class="sideNav">
+    <a style="margin: 0; background-color: inherit; border: none; padding-right: 0;" href="javascript:void(0)" class="closebtn"
+    onclick="closeNav()">&times;</a>
+
+    <ul>
+        {% for item in nav-list.items %}
+        <li>
+            <a href="{{ item.url }}">{{ item.title }}</a>
+        </li>
+        {% endfor %}
+    </ul>
+</div>
