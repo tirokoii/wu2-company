@@ -1,0 +1,53 @@
+---
+permalink: /about.html
+---
+
+<div class="about-hero">
+    <div class="about-hero-content">
+        <h1>Om oss</h1>
+        <p>Reboil är en fantastisk plats för <span>alla</span>, vi jobbar konstant med att förbättra både våra <span>kunders</span> och <span>anställdas</span> dagar</p>
+    </div>
+</div>
+<main>
+    <div class="first-box">
+        <img src="images/a-cup-of-coffee-on-a-saucer.jpg" alt="green-cup">
+        <div class="text">
+            <h1>{{ companyinfo.product[1] }}!</h1>
+            <p>{{ companyinfo.USP }}</p>
+        </div>
+    </div>
+    <div class="vision">
+        <h1><i>Vår vision: “{{ companyinfo.vison[2] }}”</i></h1>
+        <p>Vi strävar efter att underlätta och hjälpa de som behöver ha lite extra energi på jobbiga dagar på ett enkelt och bekvämt viss, utan att du behöver anstränga dig.</p>
+    </div>
+    <div>
+        <h2>Våra Anställda</h2>
+        <hr>
+        <div class="about-cards">
+        <div class="row-one">
+        {% for employee in employeelist.employees %}
+            <div class="about-card">
+                <div class="image">
+                    <img src="{{ employee.img }}" alt="{{ employee.alt }}">
+                </div>
+                <p class="name"><b>{{ employee.name }}</b></p>
+                <p class="roll">{{ employee.roll }}</p>
+                <p>{{ employee.description }}</p>
+            </div>
+        {% endfor %}
+        </div>
+    </div>
+    <div>
+        <h2>Hitta oss enkelt</h2>
+        <hr>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14765.243780575496!2d17.28686500318006!3d62.44555011530874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46645e28996a531d%3A0xba7418f2cd4f80a5!2s863%2041%20Birsta!5e0!3m2!1ssv!2sse!4v1740579004395!5m2!1ssv!2sse" width="600" height="450" style="border:0; border-radius: 1ch; margin-bottom: 15ch; margin-top: 2ch;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+    <div class="text">
+        <h2>Mer om oss</h2>
+        <hr>
+        <p>{{ companyinfo.more[0] }}</p>
+        <p>{{ companyinfo.more[1] }}</p>
+    </div>
+</main>

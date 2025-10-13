@@ -1,0 +1,79 @@
+{
+    "colors": [
+        {
+            "color": "primary",
+            "text": "Primary"
+        },
+        {
+            "color": "secondary",
+            "text": "Secondary"
+        },
+        {
+            "color": "tertiary",
+            "text": "Tertiary"
+        },
+        {
+            "color": "light",
+            "text": "Light"
+        },
+        {
+            "color": "dark",
+            "text": "Dark"
+        }
+    ],
+
+    "text-on-color": [
+        {
+            "color": "primary-dark",
+            "text": "Dark på primary"
+        },
+        {
+            "color": "secondary-dark",
+            "text": "Dark på secondary"
+        },
+        {
+            "color": "tertiary-dark",
+            "text": "Dark på tertiary"
+        },
+        {
+            "color": "primary-light",
+            "text": "Light på primary"
+        },
+        {
+            "color": "secondary-light",
+            "text": "Light på secondary"
+        },
+        {
+            "color": "tertiary-light",
+            "text": "Light på tertiary"
+        }
+    ],
+
+    "images": [
+        {
+            "url": "/images/a-cup-of-coffee-on-a-saucer.jpg",
+            "alt": "coffee-cup2"
+        },
+        {
+            "url": "/images/coffeemaker.png",
+            "alt": "coffee-maker"
+        },
+        {
+            "url": "/images/co.b.jpg",
+            "alt": "woman-holding-coffee"
+        },
+        {
+            "url": "/images/d8727543-074c-47a0-9894-34a872261842.jpg",
+            "alt": "blue-cup"
+        }
+    ],
+    
+    "cards": [
+        {
+            "style": "hero-content"
+        },
+        {
+            "style": "hero-content second-content"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "articles": [
+    {
+        "title": "Vi nyttjar endast miljövänliga och etiska råvaror",
+        "blurb": "ReBoil fokuserar på att använda råvaror som utvinns på ett hållbart och etiskt sätt. Vi säkerställer att materialen kommer från källor som respekterar både miljö och mänskliga rättigheter...",
+        "img": "images/coffeemaker.png",
+        "alt": "bild på material"
+    },
+    {
+        "title": "Visste du att de som dricker mest kaffe är kontors chefer?",
+        "blurb": "I den nya SIFO-underfökningen från Beans in cup framgår det att kontors chefer är de som dricker mest kaffe. De dricker nämligen sammanlagt 12 miljoner koppar varje dag!",
+        "img": "images/woman.coffee.png",
+        "alt": "kvinna som håller i kaffe"
+    }
+]
+}

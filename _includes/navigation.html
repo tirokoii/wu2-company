@@ -1,6 +1,6 @@
 <nav>
     <div class="navbar">
-        <a href="index.html">
+        <a href="/">
             <div class="brand">
                 <img class="logo" src="/images/reboil.logo.svg" alt="logo">
                 <div class="brand-text">
@@ -10,16 +10,16 @@
         </a>
         <div class="nav">
             <ul class="nav-list">
-                {% for item in nav-list.items %}
-                    {% if item.tag == "front" %}
-                        {% if item.title == "Beställ" %}
-                        <li  class="call-for-action">
-                            <a href="{{ item.url }}">{{ item.title }}</a>
-                        </li>
-                        {% endif %}
+                {% for item in navlist.items %}
+                    {% if item.tag == "front" and item.title != "Beställ" %}
                     <li id="btn">
                         <a href="{{ item.url }}">{{ item.title }}</a>
                     </li>
+                    {% endif %}
+                    {% if item.title == "Beställ" %}
+                        <li  class="call-for-action">
+                            <a href="{{ item.url }}">{{ item.title }}</a>
+                        </li>
                     {% endif %}
                 {% endfor %}
                     <span  class="hamburger" onclick="openNav()">☰</span>

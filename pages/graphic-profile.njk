@@ -1,0 +1,118 @@
+---
+permalink: /graphic-profile.html
+---
+
+<div class="graphic-hero">
+    <div class="content">
+        <h1>Detta är en documentation på ett design system</h1>
+        <p>Här kommer jag att testa och vissa up min grafiska profil som jag har skapat under och innan företaget färdigställdes. </p>
+    </div>
+</div>
+<main>
+    <div>
+        <h2>Font, heading och paragraph test</h2>
+        {% for i in range(1, 3) %}
+        <br>
+        {% endfor %}
+        <div>
+            {% for i in range(1, 5) %}
+                <h{{i}}>Heading level {{ i }}</h{{i}}>
+            {%- endfor %}
+        </div>
+        <div>
+            {% for i in range(1, 3) %}
+            <br> 
+            {% endfor %}
+            <h3>Brödtext</h3>
+            <br>
+            <div>
+                {% for i in range(1, 3) %}
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eum facere adipisci velit odio alias dicta, deserunt impedit, numquam, magnam expedita excepturi corporis aliquid atque nihil quam nam accusantium quibusdam fugit.</p>
+                {% endfor %}
+                {% for i in range(1, 5) %}
+                <br>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div>
+    <br>
+    <br>
+        <h2>Links, buttons och lists</h2>
+        <p>Unordered</p>
+        <ul>
+            <br>
+            {% for i in range(1, 5) %}
+                <li>
+                    <a href="#">Link</a>
+                </li>      
+            {% endfor %}
+        </ul>
+        <br>
+        <p>Ordered</p>
+        <ol>
+            <li>
+                <a href="#">Link</a>
+            </li>
+            <button>Button</button>
+        </ol>
+    </div>
+    <div>
+        {% for i in range(1, 7) %}
+            <br>
+            {% if i == 6 %}
+            <hr>
+            {% endif %}
+        {% endfor %}
+        <h3>Färger</h3>
+        <br>
+        <div class="boxes">
+            {% for item in graphiclist.colors %}
+            <div class="{{ item.color }}">
+                <p>{{ item.text }}</p>
+            </div>
+            {% endfor %}
+        </div>
+        <br>
+        <br>
+        <h3>Text på färg</h3>
+        <br>
+        <div class="boxes">
+        {% for item in graphiclist.text-on-color %}
+            <div class="{{ item.color }}">
+                <p>{{ item.text }}</p>
+            </div>
+        {% endfor %}
+        </div>
+        {% for i in range(1, 5) %}
+            <br>
+            {% if i == 4 %}
+            <hr>
+            {% endif %}
+        {% endfor %}
+    </div>
+    <div>
+        <h2>Bilder</h2>
+        <div class="pictures">
+            {% for item in graphiclist.images %}
+                <img src="{{ item.url }}" alt="{{ item.alt }}">
+            {% endfor %}
+        </div>
+    </div>
+    <div>
+        <hr>
+        <br>
+        <h2>Kort</h2>
+        <br>
+        <br>
+        <div class="cards">
+        {% for card in graphiclist.cards %}
+            <div class="{{ card.style }}">
+                <h1>Kort</h1>
+                <p class="p1">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+            </div>
+        {% endfor %}
+        </div>
+    </div>
+</main>
