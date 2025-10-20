@@ -1,0 +1,2 @@
+# Hur har det varit?
+Jag tycker att det har gått ganska bra. Eftersom layouten och css redan var klar kunde jag lätt se vad som kunde optimeras med nunjucks funktioner samt eleventy. Jag jobbade inte med att optimera css eftersom den fungerar som den är. Det största problemet jag stötte på var att eleventy inte tyckte om att jag använde bindesträck på mina JSON filer, men det löste sig.
